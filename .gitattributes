@@ -1,3 +1,5 @@
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.mkv filter=lfs diff=lfs merge=lfs -text
 *.webm filter=lfs diff=lfs merge=lfs -text
+assets/videos/1.webm -filter -diff -merge -text
+assets/videos/2.webm -filter -diff -merge -text
