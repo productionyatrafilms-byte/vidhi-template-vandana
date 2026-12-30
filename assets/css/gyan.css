@@ -82,6 +82,14 @@
     url("../../fonts/Italiana-Regular.ttf") format("truetype");
 }
 
+/* Italiana only has old-style digits (its "1" reads as a capital I), so digits use a serif
+   with full-height figures. */
+@font-face {
+  font-family: "Italiana";
+  src: local("Times New Roman"), local("Tinos"), local("Liberation Serif");
+  unicode-range: U+0030-0039;
+}
+
 @font-face {
   font-family: "Otama";
   src: local("Otama");
